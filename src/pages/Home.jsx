@@ -5,6 +5,7 @@ import Industries from '../components/sections/Industries';
 import About from '../components/sections/About';
 import Stats from '../components/sections/Stats';
 import Contact from '../components/sections/Contact';
+import Careers from '../components/sections/Careers';
 import Footer from '../components/sections/Footer';
 
 export default function Home() {
@@ -12,9 +13,10 @@ export default function Home() {
     <div className="min-h-screen bg-sand">
       <NavBar />
       <Hero />
+      <About />
       <Services />
       <Industries />
-      <About />
+      <Careers />
       <Stats />
       <Contact />
       <Footer />

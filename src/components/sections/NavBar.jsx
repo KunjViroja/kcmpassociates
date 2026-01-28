@@ -69,9 +69,9 @@ export default function NavBar() {
   // Sample nav links - replace with your actual data
   const navLinks = [
     { label: 'Home', href: '#home' },
+    { label: 'About', href: '#about' },
     { label: 'Services', href: '#services' },
     { label: 'Industries', href: '#industries' },
-    { label: 'About', href: '#about' },
     { label: 'Careers', href: '#careers' }
   ];
 
@@ -118,8 +118,8 @@ export default function NavBar() {
   return (
     <header
       className={`sticky top-0 z-50 transition-all duration-500 ${scrolled
-          ? 'bg-[#E5E1DD]/95 backdrop-blur-lg shadow-lg border-b border-[#C0D5D6]'
-          : 'bg-[#E5E1DD]/90 backdrop-blur border-b border-[#C0D5D6]/60'
+        ? 'bg-[#E5E1DD]/95 backdrop-blur-lg shadow-lg border-b border-[#C0D5D6]'
+        : 'bg-[#E5E1DD]/90 backdrop-blur border-b border-[#C0D5D6]/60'
         }`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-2">
@@ -162,8 +162,8 @@ export default function NavBar() {
         {/* Mobile Menu Button */}
         <button
           className={`lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-xl border-2 transition-all duration-300 ${open
-              ? 'border-[#407E8C] bg-[#407E8C] text-[#E5E1DD] rotate-90'
-              : 'border-[#C0D5D6] bg-[#E5E1DD] text-[#083A4F] hover:border-[#407E8C] hover:bg-[#C0D5D6]'
+            ? 'border-[#407E8C] bg-[#407E8C] text-[#E5E1DD] rotate-90'
+            : 'border-[#C0D5D6] bg-[#E5E1DD] text-[#083A4F] hover:border-[#407E8C] hover:bg-[#C0D5D6]'
             }`}
           onClick={() => setOpen((p) => !p)}
           aria-label="Toggle navigation"
@@ -197,8 +197,8 @@ export default function NavBar() {
                 href={link.href}
                 onClick={(e) => handleNavClick(e, link.href)}
                 className={`py-3 px-4 rounded-lg text-sm font-semibold transition-all duration-300 ${isActive
-                    ? 'bg-[#407E8C] text-[#E5E1DD]'
-                    : 'text-[#083A4F] hover:bg-[#C0D5D6] hover:text-[#407E8C]'
+                  ? 'bg-[#407E8C] text-[#E5E1DD]'
+                  : 'text-[#083A4F] hover:bg-[#C0D5D6] hover:text-[#407E8C]'
                   }`}
                 style={{
                   transitionDelay: open ? `${index * 50}ms` : '0ms'
